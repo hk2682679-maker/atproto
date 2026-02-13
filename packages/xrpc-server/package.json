@@ -30,11 +30,11 @@
     "@atproto/lexicon": "workspace:^",
     "@atproto/ws-client": "workspace:^",
     "@atproto/xrpc": "workspace:^",
-    "express": "^4.17.2",
+    "express": "^4.22.0",
     "http-errors": "^2.0.0",
     "mime-types": "^2.1.35",
     "rate-limiter-flexible": "^2.4.1",
-    "ws": "^8.12.0",
+    "ws": "^8.17.1",
     "zod": "^3.23.8"
   },
   "devDependencies": {
@@ -46,7 +46,7 @@
     "@types/ws": "^8.5.4",
     "get-port": "^6.1.2",
     "jest": "^28.1.2",
-    "jose": "^4.15.4",
+    "jose": "^4.15.5",
     "key-encoder": "^2.0.3",
     "multiformats": "^9.9.0",
     "typescript": "^5.6.3"
