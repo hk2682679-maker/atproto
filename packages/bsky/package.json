@@ -53,11 +53,11 @@
     "cors": "^2.8.5",
     "disposable-email-domains-js": "^1.5.0",
     "etcd3": "^1.1.2",
-    "express": "^4.17.2",
+    "express": "^4.22.0",
     "http-errors": "^2.0.0",
     "http-terminator": "^3.2.0",
     "ioredis": "^5.3.2",
-    "jose": "^5.0.1",
+    "jose": "^4.15.5",
     "key-encoder": "^2.0.3",
     "kysely": "^0.22.0",
     "leo-profanity": "^1.8.0",
@@ -71,7 +71,7 @@
     "structured-headers": "^1.0.1",
     "typed-emitter": "^2.1.0",
     "uint8arrays": "3.0.0",
-    "undici": "^6.19.8",
+    "undici": "^6.23.0",
     "zod": "3.23.8"
   },
   "devDependencies": {
